@@ -1565,7 +1565,8 @@ nem de propor ação de usucapião, por custo-benefício.
 > água e esgoto do corredor, foi registrada no e-SIC em **10/11/2026, às 10h41**, 63 dias depois do prazo de
 > 08/09/2026, que não foi prorrogado. Responde o SIC do **DMAE**, com base na área técnica, e anexa uma
 > certidão de uma página digitalizada. As mesmas perguntas foram refeitas no **Pedido 27** (018487-26-78),
-> que segue "Aguardando resposta" (conferido no e-SIC em 10/11/2026). Texto bruto e anexo em
+> que seguia "Aguardando resposta" em 10/11/2026 e foi respondido em 25/11/2026 com a transcrição desta
+> resposta ([leitura](#resposta-lai-ao-pedido-27-25112026-transcrição-da-resposta-do-pedido-14-sem-fato-novo)). Texto bruto e anexo em
 > `retornos-protocolos/017791-26-78/` (fora do repositório público).
 
 **Por item do pedido.**
@@ -1595,7 +1596,8 @@ nem de propor ação de usucapião, por custo-benefício.
   executivo do esgoto, mas as redes pesam pouco para as melhorias viárias: as interferências com a obra se
   resolvem no projeto executivo das interseções, e o DMAE já tinha dito em 2013 que as redes de água não
   precisavam ser remanejadas (Pedido 4). A frente que trava as interseções do P1 e do P7 é a **drenagem
-  pluvial**, já em reexame no Pedido 25. O Pedido 27, com as mesmas perguntas, segue aberto e corre sem cobrança.
+  pluvial**, já em reexame no Pedido 25. O Pedido 27, com as mesmas perguntas, seguia aberto e sem cobrança; foi
+  respondido em 25/11/2026 com a mesma resposta.
 
 ## Resposta LAI ao Pedido 30 (16/11/2026): projeto de sinalização da EPTC para a rotatória do P2, de 2024, com implantação integral à espera da acessibilidade
 
@@ -1872,6 +1874,23 @@ um projeto.
   22/02/2027 no e-SIC) e, no lugar de recurso no Pedido 28, **Pedido 31 à PGM** (019047-26-72, 18h46, prazo
   14/12/2026) sobre a cobrança ao empreendedor e a construção remanescente. O processo da Rodrigues da Fonseca
   vai no envio da ata de 22/09 à EPTC.
+
+## Resposta LAI ao Pedido 27 (25/11/2026): transcrição da resposta do Pedido 14, sem fato novo
+
+> A resposta ao **Pedido 27** (protocolo **018487-26-78**), que refez as perguntas do Pedido 14 sobre as redes
+> de água e esgoto do corredor, foi registrada no e-SIC em **25/11/2026, às 14h16**, 30 dias depois do prazo
+> de 26/10/2026, que não foi prorrogado. O SIC do **DMAE** informa que o pedido "foi respondido através do
+> protocolo 017791-2678" (Pedido 14) e transcreve aquela resposta, sem anexo. Texto bruto em
+> `retornos-protocolos/018487-26-78/` (fora do repositório público).
+
+- **Conteúdo:** idêntico ao da resposta do Pedido 14 de 10/11/2026: o coletor tronco de esgoto do
+  loteamento recebido em 2013 (Cristiano Kraemer, Jorge Pereira Nunes e Rua Rio Grande), o projeto de esgoto
+  …09862 "entendido" como executado, o processo da certidão não localizado e as peças gráficas a pedir à
+  equipe de cadastro do DMAE ([leitura](#resposta-lai-ao-pedido-14-10112026-coletor-tronco-de-esgoto-recebido-em-2013-rede-de-água-sem-resposta)).
+  A resposta ainda diz que a certidão vai "em anexo", mas não há anexo neste protocolo.
+- **Lacunas que continuam:** a **rede de água** (expediente …09861) e o projeto executivo do esgoto.
+- **Para o pleito:** nada muda. **Fechado sem reexame (decidido em 25/11/2026)**, pelos mesmos motivos do
+  Pedido 14 (decisão de 10/11/2026); a lacuna da rede de água fica registrada.
 
 ## Relação com os pontos do projeto
 

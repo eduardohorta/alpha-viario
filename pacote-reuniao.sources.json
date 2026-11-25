@@ -2,15 +2,15 @@
   "gerado_por": "scripts/build_pacote.py",
   "comando": "python3 scripts/build_pacote.py",
   "fontes": {
-    "relatorios/guia-validacao-comissao.md": "20ccad2d5301c63eb707a79123d7047c675f58708e30bc3a9663d1278b185b0f",
+    "relatorios/guia-validacao-comissao.md": "96fd04eb8b553582548531d53034f5e4d91e63755db3232f95769f76cd5dedcd",
     "relatorios/memorando-externo.md": "f2294489212729e9312aab84ac8db10aa4cf1b7511b97bca7a1a001920d2372f",
     "relatorios/anexo-matriz-pontos.md": "4ca413c61d17b5a352b28ac0e7478e0012657108e8f3fbe6cc58de2d14bf6d43",
     "scripts/build_pacote.py": "3d5ce4721273c4df09206bb8d41d057f8854521fa6d5fc0dc6f178c8811344d0",
     "mapas/mapa-pontos.png": "30a0b046d5f413d3f29d4af45d3c1ff1b2c02e217cedd5ded7776e38f4439367"
   },
-  "saida_md_sha256": "7177345975d4653c3fab69ac9b03fc21303d2f344ff427d4ccc2c54c6bdf3478",
+  "saida_md_sha256": "7d589c2d378f176ff739e3eb77972439e38c78c44d140ec634f79628e179fd39",
   "pdf_proveniencia": {
     "gerador": "pandoc 2.18"
   },
-  "saida_pdf_sha256": "84054c02ca7a55ef5ec08271678888a4579cda3c2b042e341f2230579b962860"
+  "saida_pdf_sha256": "70edcd8177a1127760c58e608410c593013903ffe370bb939fd89bbf843c6eb4"
 }

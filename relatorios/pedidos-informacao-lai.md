@@ -807,6 +807,10 @@ perguntas, cita o protocolo vencido e **não substitui** o Pedido 14, que segue 
 **Atualização (10/11/2026):** o Pedido 14 foi respondido nesta data; o 27 segue "Aguardando resposta"
 (conferido no e-SIC no mesmo dia).
 
+**Resposta (25/11/2026, 14h16, 30 dias após o prazo):** o DMAE informa que o pedido "foi respondido
+através do protocolo 017791-26-78" e transcreve a resposta do Pedido 14, sem acréscimo e sem anexo (ver
+"Respostas recebidas").
+
 **Texto para protocolar:**
 
 > Com base na Lei Federal nº 12.527/2011, e em complemento à resposta do **pedido nº
@@ -1368,9 +1372,18 @@ análise (negadas como preparatórias no reexame do Pedido 19).
   projeto executivo do esgoto; a certidão não cita o Termo de Compromisso, e nenhum dos três
   logradouros é a Estrada das Três Meninas. **Fechado sem reexame (decidido em 10/11/2026):** as redes
   pesam pouco para as melhorias viárias, e a frente que trava as interseções é a drenagem (Pedido 25);
-  o **Pedido 27**, com as mesmas perguntas, segue sem resposta e corre sem cobrança. Resposta e anexo em `retornos-protocolos/017791-26-78/`.
+  o **Pedido 27**, com as mesmas perguntas, corria sem cobrança e foi respondido em 25/11 com a transcrição desta resposta. Resposta e anexo em `retornos-protocolos/017791-26-78/`.
   Leitura completa em
   [projetos-viarios-ja-aprovados.md](projetos-viarios-ja-aprovados.md#resposta-lai-ao-pedido-14-10112026-coletor-tronco-de-esgoto-recebido-em-2013-rede-de-água-sem-resposta).
+- **Pedido 27 (018487-26-78) — respondido (25/11/2026, às 14h16, 30 dias após o prazo, sem prorrogação), remetendo ao Pedido 14.**
+  O SIC do **DMAE** informa que o pedido "foi respondido através do protocolo 017791-2678" e transcreve,
+  sem acréscimo, a resposta do **Pedido 14** (10/11/2026): certidão de 2013 do coletor tronco de esgoto do
+  loteamento, projeto de esgoto …09862 "entendido" como executado, processo da certidão não localizado e
+  peças gráficas a pedir à equipe de cadastro do DMAE. Não há anexo; a certidão é a já guardada com o
+  Pedido 14. **Nada novo:** a **rede de água** (…09861) e o projeto executivo do esgoto seguem sem
+  resposta. **Fechado sem reexame (decidido em 25/11/2026)**, pelos mesmos motivos do 14 (decisão
+  de 10/11). Resposta em `retornos-protocolos/018487-26-78/`. Leitura em
+  [projetos-viarios-ja-aprovados.md](projetos-viarios-ja-aprovados.md#resposta-lai-ao-pedido-27-25112026-transcrição-da-resposta-do-pedido-14-sem-fato-novo).
 - **Pedido 30 (018518-26-45) — respondido (16/11/2026, às 15h50, sete dias após o prazo prorrogado), parcial: projeto da rotatória enviado, implantação integral à espera da acessibilidade.**
   A **EPTC** anexou o projeto de sinalização da rotatória Monte Cristo × Rodrigues da Fonseca (pranchas
   0183.001.24.1a a 1d da GPTC, de **11/11/2024**, revisadas em **14/01/2025** para compatibilizar com o
@@ -1563,7 +1576,7 @@ análise (negadas como preparatórias no reexame do Pedido 19).
 | 24 — Depósito, cobrança e destinação da Cláusula Nona (após remessa da SMF) | SMAMUS (tema "Infraestrutura Urbana" no e-SIC) | 02/10/2026 | 018445-26-82 | ~~26/10~~ **05/11/2026** | **respondido (19/11/2026, 14h52), 14 dias após o prazo** — despacho da PGM (03/11/2026): Cláusula Nona **cumprida em 2017** (R$ 430.672,73, comunicado pela SMF em 28/07/2017), ligada aos Decretos 18.699/2014, 18.700/2014 e 19.145/2015; destinação não respondida; **fechado sem reexame** (decidido em 19/11) — derivado dos Pedidos 9 e 18 |
 | 25 — Projeto de drenagem das interseções Cristiano Kraemer e Costa Gama (CTAAPS) | SMAMUS (tema "Infraestrutura Urbana" no e-SIC) | 06/10/2026 | 018483-26-57 | ~~26/10~~ ~~05/11/2026~~ **19/11/2026** (e-SIC, após o reexame) | **respondido (05/11/2026, 23h03, pela PGM)** — projeto de drenagem não elaborado; elaboração adiada até a conclusão das desapropriações (validade de 4 anos dos projetos complementares, Dec. 20.659/2020); não diz quem elabora nem quem executa; **reexame apresentado em 09/11 (11h36) e respondido em 19/11 (17h37) sem tratar da drenagem** (texto do reexame do Pedido 28); **recurso à CMRI apresentado em 19/11 (18h47)**, "Avaliando recurso", prazo final 22/02/2027 no e-SIC — derivado do Pedido 22 |
 | 26 — Parecer 985/1997, Informação 4084/2022 e cronograma dos 4 processos (PGM) | PGM (tema "Obras Públicas" no e-SIC) | 06/10/2026 | 018485-26-62 | ~~26/10~~ **05/11/2026** | **respondido (05/11/2026, 23h16)** — Parecer 985/1997 e Informação 4084/2022 enviados; situação de cada processo com a FC correspondente; cronograma declarado inexistente (art. 12, III, Dec. 19.990/2018) — complementa o Pedido 16, que fica fechado |
-| 27 — Execução/recebimento das redes de água e esgoto (refaz o 14) | DMAE (tema "Água" no e-SIC) | 06/10/2026 | 018487-26-78 | 26/10/2026 | **prazo vencido sem resposta nem prorrogação** (conferido no e-SIC em 06/11, 10/11 e 19/11/2026; status "Aguardando resposta", sem botão de reexame) — refaz o Pedido 14, que foi respondido em 10/11/2026 |
+| 27 — Execução/recebimento das redes de água e esgoto (refaz o 14) | DMAE (tema "Água" no e-SIC) | 06/10/2026 | 018487-26-78 | 26/10/2026 | **respondido (25/11/2026, 14h16, 30 dias após o prazo, sem prorrogação), remetendo ao Pedido 14:** transcreve a resposta do 14, sem acréscimo e sem anexo; rede de água continua sem resposta; fechado sem reexame (decidido em 25/11/2026) — refaz o Pedido 14, respondido em 10/11/2026 |
 | 28 — Demolição na confluência do P7, cobrança ao empreendedor e alargamento da Rodrigues da Fonseca (PGM) | PGM (tema "Obras Públicas" no e-SIC) | 08/10/2026 | 018515-26-81 | ~~28/10~~ ~~09/11/2026~~ **19/11/2026** (e-SIC, após o reexame; o e-mail da prorrogação dizia 07/11, sábado) | **respondido (09/11/2026, 12h03), parcial** — demolição designada para 28/10, sem dizer se ocorreu (executada, segundo a comissão, sem confirmação oficial); sem registro de notificação ao empreendedor; Rodrigues da Fonseca fora do Termo de Compromisso, sem processo de desapropriação, só processo da EPTC; **reexame dos itens 1, 2 e 3(b) apresentado em 09/11 (13h52) e respondido em 19/11 (17h36), em parte**: demolição cumprida em 28/10 (certidão); cobrança e edificações remanescentes remetidas a nova solicitação; processo da Rodrigues da Fonseca remetido à EPTC; pontos sem resposta levados ao Pedido 31, sem recurso — derivado da reunião com a EPTC (22/09) e dos Pedidos 8 e 21 |
 | 29 — Termos de Compromisso e contrapartidas viárias de Ponta do Arado (P8) e da esquina João Salomoni × Cavalhada (P5) | SMAMUS (tema "Infraestrutura Urbana" no e-SIC) | 08/10/2026 | 018516-26-39 | ~~28/10~~ ~~09/11/2026~~ **19/11/2026** (e-SIC, após o reexame; o e-mail da prorrogação dizia 07/11, sábado) | **respondido (09/11/2026, 09h42), parcial** — expedientes informados (EU 002.330742.00.5, EVU de 2023 com tramitação suspensa por ordem judicial; EU 002.202375.00.0, EVU em análise), sem Termo de Compromisso, parecer ou peça viária; **reexame do item 1 apresentado em 09/11 (11h06) e provido em 19/11 (13h55)**: Parecer CAUGE 021/2023 enviado, sem contrapartida viária no P8; Termo de Compromisso não assinado; ACP 5104278-57.2021.8.21.0001 identificada — derivado da reunião com a EPTC (22/09) e do Pedido 11; o item 2 cita a Dr. Vergara por erro da ata (a via do P5 liga à Estr. João Vedana) |
 | 30 — Projeto do nó Monte Cristo × Rodrigues da Fonseca × Belém Velho × Cristiano Kraemer (P2) | EPTC (tema "Trânsito" no e-SIC) | 08/10/2026 | 018518-26-45 | ~~28/10~~ **09/11/2026** (e-SIC; o e-mail da prorrogação dizia 07/11, sábado) | **respondido (16/11/2026, 15h50, sete dias após o prazo), parcial** — projeto de sinalização da rotatória (GPTC, 11/11/2024, rev. 14/01/2025, processo 24.16.000028890-0) e projeto de acessibilidade da SMOI (mar/2026); implantação integral depende da acessibilidade (DCVU-SMSURB); sem dizer o que está implantado; item (c) não tratado; **fechado sem reexame (decidido em 17/11/2026)**; a comissão observou implantação parcial e aparente início de obra (16/11) — derivado do Pedido 5; em 14/10 a EPTC pediu por e-mail o número do processo do item (c) e foi informada (e-SIC 017397-26-59) |
@@ -1725,7 +1738,8 @@ Pedido 14, que o 27 refaz, foi respondido pelo DMAE (63 dias após o prazo); o 2
 resposta" na conferência do mesmo dia. O **Pedido 30** (EPTC) venceu em 09/11 depois de prorrogado e
 segue PRAZO_PRORROGADO em 10/11, sem botão de reexame; **decidido em 10/11/2026: aguardar**, como nos
 24 e 27. **O Pedido 30 foi respondido em 16/11/2026, às 15h50**, sete dias depois do prazo (ver
-"Respostas recebidas").
+"Respostas recebidas"). O 24 foi respondido em 19/11/2026 e o **27 em 25/11/2026, às 14h16**, 30 dias
+depois do prazo, só com a transcrição da resposta do Pedido 14.
 
 **Resposta do Pedido 20 (recebida em 15/10/2026, às 18h08, dentro do prazo prorrogado):** intermediária — a SMF informou que o
 levantamento está em análise e será feito pela Divisão de Avaliação de Imóveis em três semanas,
