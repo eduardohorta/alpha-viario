@@ -1075,7 +1075,7 @@ como prazo final.
   CAADHAP em 24/11/2025). O EVU, se aberto, seria outro processo e **não foi localizado**: a pesquisa
   pública por texto (número do EU e "Village Sul") não achou nada, nem o próprio processo das
   Diretrizes, e por isso não serve para afirmar que o EVU não existe. A pergunta foi feita à SMAMUS no
-  **Pedido 32** (019049-26-88, 19/11/2026, prazo 14/12).
+  **Pedido 32** (019049-26-88, 19/11/2026, prazo 14/12, prorrogado em 14/12 para 24/12).
 - **SMMU (15/05/2025):** diz que as condições de mobilidade da região são "deficitárias" e que a Rua
   Catarino Andreatta será "rota alternativa para acesso à Estrada Cristiano Kraemer". Exige
   **prolongar** a Catarino Andreatta (norte–sul, até a Av. Romeu Samarani Ferreira; 20 m), a Rua
