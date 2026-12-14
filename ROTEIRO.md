@@ -33,7 +33,7 @@ ou apoio a uma vistoria técnica, mas não condicionam a consolidação nem o pr
 
 ## 2. Janelas de calendário (por que não dá para esperar indefinidamente)
 
-- **LOA 2027.** A [página oficial municipal](https://prefeitura.poa.br/smpg/lei-orcamentaria-anual-loa), consultada em 25/09/2026, informa envio do projeto até **15/out** (data já passada; conferir o envio) e votação até **5/dez**. Essas datas não garantem dotação: confirmar com o Município os requisitos e a viabilidade de inclusão do pleito.
+- **LOA 2027.** A [página oficial municipal](https://prefeitura.poa.br/smpg/lei-orcamentaria-anual-loa), consultada em 25/09/2026, informa envio do projeto até **15/out** (data já passada; conferir o envio) e votação até **5/dez**. Essas datas não garantem dotação: confirmar com o Município os requisitos e a viabilidade de inclusão do pleito. **Atualização (14/12/2026):** a Câmara aprovou a LOA 2027 em 02/12, sem que o pleito tivesse sido protocolado; não se achou dotação específica para o eixo (busca não conclusiva). Restam créditos suplementares ou a LOA 2028.
 
 - **Regulamentação do PDUS/LUOS.** Sanção, publicação e transição em curso em 2026. É a
   janela para vincular **contrapartidas viárias de novos empreendimentos** da Zona Sul aos
