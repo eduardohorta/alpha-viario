@@ -1872,7 +1872,7 @@ um projeto.
   processo da Rodrigues da Fonseca.
 - **Decidido e feito em 19/11/2026:** **recurso à CMRI no Pedido 25** (18h47; "Avaliando recurso", prazo final
   22/02/2027 no e-SIC) e, no lugar de recurso no Pedido 28, **Pedido 31 à PGM** (019047-26-72, 18h46, prazo
-  14/12/2026) sobre a cobrança ao empreendedor e a construção remanescente. O processo da Rodrigues da Fonseca
+  14/12/2026, prorrogado em 14/12 para 24/12) sobre a cobrança ao empreendedor e a construção remanescente. O processo da Rodrigues da Fonseca
   vai no envio da ata de 22/09 à EPTC.
 
 ## Resposta LAI ao Pedido 27 (25/11/2026): transcrição da resposta do Pedido 14, sem fato novo
