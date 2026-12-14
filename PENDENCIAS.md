@@ -12,10 +12,10 @@
 
 | Quando | O quê | Quem |
 |---|---|---|
-| Até 24/12 (conferir no e-SIC) | **Pedido 31 (PGM, 019047-26-72, protocolado em 19/11):** cobrança ao empreendedor pela 2ª fase do P7 em qualquer setor da PGM e situação da construção remanescente na confluência; feito no lugar de recurso no Pedido 28. **Prorrogado em 14/12** por 10 dias (prazo original 14/12) | G |
+| Até 24/12 (e-SIC) | **Pedido 31 (PGM, 019047-26-72, protocolado em 19/11):** cobrança ao empreendedor pela 2ª fase do P7 em qualquer setor da PGM e situação da construção remanescente na confluência; feito no lugar de recurso no Pedido 28. **Prorrogado em 14/12** por 10 dias (prazo original 14/12) | G |
 | Até 22/02/2027 (prazo do e-SIC) | **Recurso à CMRI do Pedido 25** (apresentado em 19/11, 18h47; "Avaliando recurso"): quem elabora e quem executa o projeto de drenagem do P1 e do P7 | G |
 | Até 29/11 | Pedido 29: recurso à CMRI possível, sem peça existente que tenha ficado de fora (a dúvida do P8 vai para reunião, abaixo). O Pedido 24 foi fechado sem reexame em 19/11 | C/G |
-| Sem data | Validade de 12 meses das Diretrizes do Loteamento Village Sul, na Cristiano Kraemer (Pedido 19), contada até cerca de 19/11 (a confirmar). **Conferido no SEI em 19/11:** Diretrizes sem andamento desde 10/12/2025; EVU não localizado, mas a pesquisa pública por texto não acha nem o próprio processo e não é conclusiva. Confirmar por pedido LAI à SMAMUS se foi aberto EVU para o EU 002.345695.00.1: **Pedido 32 protocolado em 19/11** (019049-26-88), **prorrogado em 14/12** por 10 dias: novo prazo **24/12** (pelo e-mail; conferir no e-SIC) | G |
+| Sem data | Validade de 12 meses das Diretrizes do Loteamento Village Sul, na Cristiano Kraemer (Pedido 19), contada até cerca de 19/11 (a confirmar). **Conferido no SEI em 19/11:** Diretrizes sem andamento desde 10/12/2025; EVU não localizado, mas a pesquisa pública por texto não acha nem o próprio processo e não é conclusiva. Confirmar por pedido LAI à SMAMUS se foi aberto EVU para o EU 002.345695.00.1: **Pedido 32 protocolado em 19/11** (019049-26-88), **prorrogado em 14/12** por 10 dias: novo prazo **24/12** (conferido no e-SIC) | G |
 | Até 05/12 | Votação da LOA 2027: conferir se o pleito tem viabilidade orçamentária | C/G |
 | A partir de 29/12 | Novo decreto do P6 (FC 8067) pode ser editado: acompanhar | G |
 | Sem data | Fechar a ata de 22/09 e enviar o registro ao gabinete da EPTC, pedindo por escrito o que foi só verbal (P1, P2, P9) e o número do processo da Rodrigues da Fonseca; no P2, a ata não deve dizer "sem projeto" (Pedido 30) | C |

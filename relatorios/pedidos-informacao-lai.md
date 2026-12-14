@@ -1580,8 +1580,8 @@ análise (negadas como preparatórias no reexame do Pedido 19).
 | 28 — Demolição na confluência do P7, cobrança ao empreendedor e alargamento da Rodrigues da Fonseca (PGM) | PGM (tema "Obras Públicas" no e-SIC) | 08/10/2026 | 018515-26-81 | ~~28/10~~ ~~09/11/2026~~ **19/11/2026** (e-SIC, após o reexame; o e-mail da prorrogação dizia 07/11, sábado) | **respondido (09/11/2026, 12h03), parcial** — demolição designada para 28/10, sem dizer se ocorreu (executada, segundo a comissão, sem confirmação oficial); sem registro de notificação ao empreendedor; Rodrigues da Fonseca fora do Termo de Compromisso, sem processo de desapropriação, só processo da EPTC; **reexame dos itens 1, 2 e 3(b) apresentado em 09/11 (13h52) e respondido em 19/11 (17h36), em parte**: demolição cumprida em 28/10 (certidão); cobrança e edificações remanescentes remetidas a nova solicitação; processo da Rodrigues da Fonseca remetido à EPTC; pontos sem resposta levados ao Pedido 31, sem recurso — derivado da reunião com a EPTC (22/09) e dos Pedidos 8 e 21 |
 | 29 — Termos de Compromisso e contrapartidas viárias de Ponta do Arado (P8) e da esquina João Salomoni × Cavalhada (P5) | SMAMUS (tema "Infraestrutura Urbana" no e-SIC) | 08/10/2026 | 018516-26-39 | ~~28/10~~ ~~09/11/2026~~ **19/11/2026** (e-SIC, após o reexame; o e-mail da prorrogação dizia 07/11, sábado) | **respondido (09/11/2026, 09h42), parcial** — expedientes informados (EU 002.330742.00.5, EVU de 2023 com tramitação suspensa por ordem judicial; EU 002.202375.00.0, EVU em análise), sem Termo de Compromisso, parecer ou peça viária; **reexame do item 1 apresentado em 09/11 (11h06) e provido em 19/11 (13h55)**: Parecer CAUGE 021/2023 enviado, sem contrapartida viária no P8; Termo de Compromisso não assinado; ACP 5104278-57.2021.8.21.0001 identificada — derivado da reunião com a EPTC (22/09) e do Pedido 11; o item 2 cita a Dr. Vergara por erro da ata (a via do P5 liga à Estr. João Vedana) |
 | 30 — Projeto do nó Monte Cristo × Rodrigues da Fonseca × Belém Velho × Cristiano Kraemer (P2) | EPTC (tema "Trânsito" no e-SIC) | 08/10/2026 | 018518-26-45 | ~~28/10~~ **09/11/2026** (e-SIC; o e-mail da prorrogação dizia 07/11, sábado) | **respondido (16/11/2026, 15h50, sete dias após o prazo), parcial** — projeto de sinalização da rotatória (GPTC, 11/11/2024, rev. 14/01/2025, processo 24.16.000028890-0) e projeto de acessibilidade da SMOI (mar/2026); implantação integral depende da acessibilidade (DCVU-SMSURB); sem dizer o que está implantado; item (c) não tratado; **fechado sem reexame (decidido em 17/11/2026)**; a comissão observou implantação parcial e aparente início de obra (16/11) — derivado do Pedido 5; em 14/10 a EPTC pediu por e-mail o número do processo do item (c) e foi informada (e-SIC 017397-26-59) |
-| 31 — Cobrança ao empreendedor pela 2ª fase do P7 e construção remanescente na confluência (PGM) | PGM (tema "Obras Públicas" no e-SIC) | 19/11/2026 | 019047-26-72 | ~~14/12~~ **24/12/2026** (e-mail; conferir no e-SIC) | **prorrogado (+10 dias)** — derivado do reexame do Pedido 28 (sugestão da PGM de nova solicitação) |
-| 32 — Etapa de EVU do Loteamento Village Sul (EU 002.345695.00.1), validade das Diretrizes | SMAMUS (tema "Infraestrutura Urbana" no e-SIC) | 19/11/2026 | 019049-26-88 | ~~14/12~~ **24/12/2026** (e-mail; conferir no e-SIC) | **prorrogado (+10 dias)** — derivado do Pedido 19 (Parecer CAADHAP 007/2025) |
+| 31 — Cobrança ao empreendedor pela 2ª fase do P7 e construção remanescente na confluência (PGM) | PGM (tema "Obras Públicas" no e-SIC) | 19/11/2026 | 019047-26-72 | ~~14/12~~ **24/12/2026** (e-SIC, conferido em 14/12) | **prorrogado (+10 dias)** — derivado do reexame do Pedido 28 (sugestão da PGM de nova solicitação) |
+| 32 — Etapa de EVU do Loteamento Village Sul (EU 002.345695.00.1), validade das Diretrizes | SMAMUS (tema "Infraestrutura Urbana" no e-SIC) | 19/11/2026 | 019049-26-88 | ~~14/12~~ **24/12/2026** (e-SIC, conferido em 14/12) | **prorrogado (+10 dias)** — derivado do Pedido 19 (Parecer CAADHAP 007/2025) |
 
 **Prorrogação (22/07/2026):** os Pedidos 1, 4, 5, 6 e 7 receberam, por e-mail, prorrogação de
 prazo por **10 dias**, com base no **art. 14, §3º, do Decreto Municipal nº 19.990/2018**,
@@ -1719,8 +1719,8 @@ comissão decidir).
 assinado pela SMTC) prorrogou o prazo por **10 dias**, com a mesma base legal (**art. 14, §3º, do
 Decreto Municipal nº 19.990/2018**) e a mesma justificativa ("a informação não se encontra
 sistematizada em nossos arquivos"). O e-mail não traz a nova data; contados 10 dias do prazo
-original, o novo prazo é **24/12/2026** (quinta-feira), a conferir no e-SIC, que já divergiu do
-e-mail nos Pedidos 28–30. Comunicada no próprio dia do prazo original (14/12), mesmo padrão dos
+original, o novo prazo é **24/12/2026** (quinta-feira), confirmado no e-SIC em 14/12 (status
+`PRAZO_PRORROGADO`, registrado às 09h25). Comunicada no próprio dia do prazo original (14/12), mesmo padrão dos
 Pedidos 19, 23, 24 e 29, também da SMAMUS. A prorrogação não diz se há EVU aberto para o EU
 002.345695.00.1; a omissão após o novo prazo seguiria o caminho dos Pedidos 14 e 23 (sem reexame no
 e-SIC; pedido novo, se a comissão decidir).
@@ -1729,7 +1729,8 @@ e-SIC; pedido novo, se a comissão decidir).
 assinado pela SMTC) também prorrogou o prazo por **10 dias**, com a mesma base legal (**art. 14,
 §3º, do Decreto Municipal nº 19.990/2018**) e a mesma justificativa ("a informação não se encontra
 sistematizada em nossos arquivos"). O e-mail não traz a nova data; contados 10 dias do prazo
-original, o novo prazo é **24/12/2026** (quinta-feira), a conferir no e-SIC. Comunicada no próprio
+original, o novo prazo é **24/12/2026** (quinta-feira), confirmado no e-SIC em 14/12 (status
+`PRAZO_PRORROGADO`, registrado às 15h40). Comunicada no próprio
 dia do prazo original (14/12), mesmo padrão dos Pedidos 16 e 28, também da PGM. A prorrogação não
 diz se a PGM tem registro de cobrança ao empreendedor ou da situação da construção remanescente; a
 omissão após o novo prazo seguiria o caminho dos Pedidos 14 e 23 (sem reexame no e-SIC; pedido
